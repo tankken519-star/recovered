@@ -34,41 +34,32 @@ const Navbar = ({
   whatsAppNumber,
 }: NavbarProps) => {
   const [mobileOpen, setMobileOpen] = useState(false);
-  const [scrolled, setScrolled] = useState(false);
   const location = useLocation();
   const phoneHref = `tel:${phoneNumber}`;
-
-  useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 18);
-    onScroll();
-    window.addEventListener("scroll", onScroll);
-
-    return () => window.removeEventListener("scroll", onScroll);
-  }, []);
 
   useEffect(() => {
     setMobileOpen(false);
   }, [location.pathname]);
 
-  const isLightShell = scrolled || location.pathname !== "/";
+  const isLightShell = true;
 
   return (
-    <header className="fixed inset-x-0 top-0 z-50 px-4 py-4 sm:px-6 lg:px-8">
+    <header className="fixed inset-x-0 top-0 z-50 border-b border-[#24251f]/15 bg-[#f4f1e8]/95 px-4 py-2 backdrop-blur-md sm:px-6 lg:px-8">
       <div className="container-max">
         <div
           className={cn(
-            "rounded-[30px] border px-4 py-3 transition-all duration-300 sm:px-6",
+            "border-0 px-0 py-1 transition-all duration-300 sm:px-0",
             isLightShell
-              ? "surface-panel border-border/80"
-              : "border-white/10 bg-[rgba(13,47,53,0.68)] text-white shadow-[0_30px_80px_-50px_rgba(9,34,41,0.85)] backdrop-blur-xl"
+              ? "bg-transparent text-foreground"
+              : "bg-transparent text-foreground"
           )}
         >
           <div className="flex items-center gap-3 lg:gap-5">
             <Link to="/" className="flex min-w-0 items-center gap-3">
               <div
                 className={cn(
-                  "flex h-12 w-12 items-center justify-center rounded-2xl border",
-                  isLightShell ? "border-border/80 bg-background" : "border-white/10 bg-white/10"
+                  "flex h-11 w-11 items-center justify-center border border-foreground/15",
+                  "bg-background"
                 )}
               >
                 <img src={rotoLogo} alt="Roto Tanks Kenya" className="h-8 w-auto" />
@@ -76,16 +67,16 @@ const Navbar = ({
               <div className="min-w-0">
                 <div
                   className={cn(
-                    "truncate text-sm font-semibold uppercase tracking-[0.28em]",
-                    isLightShell ? "text-primary" : "text-white/70"
+                    "truncate text-xs font-extrabold uppercase tracking-[0.2em]",
+                    "text-foreground"
                   )}
                 >
                   Roto Tanks Kenya
                 </div>
                 <div
                   className={cn(
-                    "truncate text-sm",
-                    isLightShell ? "text-muted-foreground" : "text-white/70"
+                    "truncate text-xs",
+                    "text-muted-foreground"
                   )}
                 >
                   Water storage solutions for homes, farms, schools, and projects
@@ -96,8 +87,8 @@ const Navbar = ({
             <div className="hidden flex-1 items-center justify-center lg:flex">
               <div
                 className={cn(
-                  "flex items-center gap-1 rounded-full px-2 py-2",
-                  isLightShell ? "bg-muted/60" : "bg-white/10"
+                  "flex items-center gap-0.5 border-l border-foreground/15 px-2",
+                  "bg-transparent"
                 )}
               >
                 {navLinks.map((link) => {
@@ -108,11 +99,11 @@ const Navbar = ({
                       key={link.href}
                       to={link.href}
                       className={cn(
-                        "rounded-full px-4 py-2 text-sm font-semibold transition-all duration-200",
+                        "px-3 py-2 text-xs font-bold transition-all duration-200",
                         active
                           ? isLightShell
-                            ? "bg-background text-primary shadow-sm"
-                            : "bg-white text-foreground"
+                            ? "bg-primary text-primary-foreground"
+                            : "bg-primary text-primary-foreground"
                           : isLightShell
                             ? "text-foreground/80 hover:text-primary"
                             : "text-white/70 hover:text-white"
