@@ -41,13 +41,13 @@ const Contact = () => {
                   {
                     icon: PhoneCall,
                     label: "Call sales",
-                    value: "+254786698012",
-                    href: "tel:+254786698012",
+                    value: "+254755618199",
+                    href: "tel:+254755618199",
                   },
                   {
                     icon: MessageCircle,
                     label: "WhatsApp orders",
-                    value: "+254786698012",
+                    value: "+254755618199",
                     href: buildWhatsAppInquiryUrl(),
                     external: true,
                   },

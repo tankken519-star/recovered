@@ -27,7 +27,7 @@ type NavbarProps = {
   whatsAppNumber?: string;
 };
 
-const DEFAULT_PHONE_NUMBER = "+254786698012";
+const DEFAULT_PHONE_NUMBER = "+254755618199";
 
 const Navbar = ({
   phoneNumber = DEFAULT_PHONE_NUMBER,

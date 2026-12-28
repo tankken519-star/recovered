@@ -15,7 +15,7 @@ type ProductsProps = {
   sectionClassName?: string;
 };
 
-const DEFAULT_SALES_PHONE_NUMBER = "+254786698012";
+const DEFAULT_SALES_PHONE_NUMBER = "+254755618199";
 
 const Products = ({
   introPosition = "above",

@@ -5,7 +5,7 @@ const MobileStickyCta = () => {
   return (
     <div className="fixed bottom-[calc(1rem+env(safe-area-inset-bottom))] right-4 z-50 flex flex-col items-end gap-3 md:hidden">
       <a
-        href="tel:+254786698012"
+        href="tel:+254755618199"
         className="inline-flex items-center gap-2 rounded-full border border-border/70 bg-background/95 px-4 py-3 text-sm font-semibold text-foreground shadow-[0_22px_45px_-24px_rgba(9,34,41,0.55)] backdrop-blur-xl transition duration-300 hover:-translate-y-0.5 hover:bg-background"
       >
         <span className="flex h-10 w-10 items-center justify-center rounded-full bg-primary/10 text-primary">

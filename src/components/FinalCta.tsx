@@ -45,11 +45,11 @@ const FinalCta = () => {
                 Order on WhatsApp now
               </a>
               <a
-                href="tel:+254786698012"
+                href="tel:+254755618199"
                 className="inline-flex items-center justify-center gap-2 rounded-full border border-white/10 bg-white/10 px-6 py-3.5 text-sm font-semibold text-white transition duration-300 hover:bg-white/10"
               >
                 <PhoneCall className="h-4 w-4" />
-                Call +254786698012
+                Call +254755618199
               </a>
             </div>
           </div>

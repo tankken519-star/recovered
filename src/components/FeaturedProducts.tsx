@@ -41,7 +41,7 @@ const FeaturedProducts = () => {
                 Ask about best sellers
               </a>
               <a
-                href="tel:+254786698012"
+                href="tel:+254755618199"
                 className="cta-secondary inline-flex items-center justify-center gap-2"
               >
                 <PhoneCall className="h-4 w-4" />

@@ -1,5 +1,5 @@
-const WHATSAPP_NUMBER = "+254786698012";
-export const QUOTE_REQUEST_WHATSAPP_NUMBER = "+254786698012";
+const WHATSAPP_NUMBER = "+254755618199";
+export const QUOTE_REQUEST_WHATSAPP_NUMBER = "+254755618199";
 
 type WhatsAppInquiryOptions = {
   name?: string;

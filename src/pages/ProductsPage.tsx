@@ -3,8 +3,8 @@ import Navbar from "@/components/Navbar";
 import Products from "@/components/Products";
 import WhatsAppButton from "@/components/WhatsAppButton";
 
-const PRODUCTS_PAGE_PHONE_NUMBER = "+254786698012";
-const PRODUCTS_PAGE_WHATSAPP_NUMBER = "+254786698012";
+const PRODUCTS_PAGE_PHONE_NUMBER = "+254755618199";
+const PRODUCTS_PAGE_WHATSAPP_NUMBER = "+254755618199";
 
 const ProductsPage = () => (
   <div className="min-h-screen bg-background text-foreground">

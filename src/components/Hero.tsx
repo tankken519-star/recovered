@@ -36,8 +36,8 @@ const Hero = () => (
               >
                 <MessageCircle className="h-4 w-4" /> Talk to sales <ArrowRight className="h-4 w-4" />
               </a>
-              <a href="tel:+254786698012" className="inline-flex items-center justify-center gap-3 border border-[#24251f] px-6 py-4 text-sm font-bold uppercase tracking-[0.08em] text-[#24251f] transition-colors hover:bg-[#24251f] hover:text-white">
-                <PhoneCall className="h-4 w-4" /> Call 0786 698 012
+              <a href="tel:+254755618199" className="inline-flex items-center justify-center gap-3 border border-[#24251f] px-6 py-4 text-sm font-bold uppercase tracking-[0.08em] text-[#24251f] transition-colors hover:bg-[#24251f] hover:text-white">
+                <PhoneCall className="h-4 w-4" /> Call +254755618199
               </a>
             </div>
           </div>
