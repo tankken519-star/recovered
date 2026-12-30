@@ -43,9 +43,9 @@ const Hero = () => (
           </div>
 
           <div className="mt-12 grid grid-cols-3 border-y border-[#c9c5ba] py-5">
-            <div><div className="text-2xl font-display font-bold text-[#24251f]">1k–20k</div><div className="mt-1 text-[10px] font-bold uppercase tracking-[0.16em] text-[#77776f]">Litres</div></div>
-            <div className="border-x border-[#c9c5ba] pl-4 sm:pl-6"><div className="text-2xl font-display font-bold text-[#24251f]">KSh 5.5k</div><div className="mt-1 text-[10px] font-bold uppercase tracking-[0.16em] text-[#77776f]">Starting price</div></div>
-            <div className="pl-4 sm:pl-6"><div className="text-2xl font-display font-bold text-[#24251f]">Kenya</div><div className="mt-1 text-[10px] font-bold uppercase tracking-[0.16em] text-[#77776f]">Delivery support</div></div>
+            <div><div className="text-2xl font-display font-bold text-[#24251f]">1k–24k</div><div className="mt-1 text-[10px] font-bold uppercase tracking-[0.16em] text-[#77776f]">Litres</div></div>
+            <div className="border-x border-[#c9c5ba] pl-4 sm:pl-6"><div className="text-2xl font-display font-bold text-[#24251f]">KSh 6.5k</div><div className="mt-1 text-[10px] font-bold uppercase tracking-[0.16em] text-[#77776f]">Starting price</div></div>
+            <div className="pl-4 sm:pl-6"><div className="text-xl font-display font-bold text-[#24251f] sm:text-2xl">Free</div><div className="mt-1 text-[10px] font-bold uppercase tracking-[0.16em] text-[#77776f]">Delivery countrywide</div></div>
           </div>
         </motion.div>
 

@@ -12,7 +12,7 @@ const quickLinks = [
   { label: "FAQs", href: "/faq" },
 ];
 
-const tankLinks = ["1,000L", "2,000L", "3,000L", "5,000L", "10,000L", "20,000L"];
+const tankLinks = ["1,000L", "2,000L", "3,000L", "5,000L", "10,000L", "20,000L", "24,000L"];
 
 type FooterProps = {
   phoneNumber?: string;

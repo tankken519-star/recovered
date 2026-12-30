@@ -18,7 +18,7 @@ const benefits = [
   {
     icon: Layers,
     title: "Multiple capacities",
-    desc: "A broad range from 1,000L to 20,000L gives buyers a cleaner path to the right size.",
+    desc: "A broad range from 1,000L to 24,000L gives buyers a cleaner path to the right size.",
   },
   {
     icon: Home,

@@ -10,9 +10,9 @@ import SectionHeading from "@/components/SectionHeading";
 import { buildWhatsAppInquiryUrl } from "@/lib/whatsapp";
 
 const faqs = [
-  { q: "What sizes of water tanks do you offer?", a: "We offer tanks from 1,000L, 1,500L, 2,000L, 2,500L, 3,000L, 4,000L, 5,000L, 6,000L, 8,000L, 10,000L, 16,000L, up to 20,000L." },
+  { q: "What sizes of water tanks do you offer?", a: "We offer tanks in 1,000L, 2,000L, 3,000L, 4,000L, 5,000L, 6,000L, 8,000L, 10,000L, 16,000L, 20,000L, and 24,000L sizes." },
   { q: "Are your tanks food-grade safe?", a: "Yes, all our tanks are manufactured using 100% virgin food-grade polyethylene material that is safe for storing drinking water." },
-  { q: "Do you deliver nationwide?", a: "Yes, we deliver to all 47 counties across Kenya. Delivery charges vary by location. Contact us for a delivery quote." },
+  { q: "Do you deliver nationwide?", a: "Yes, we offer free delivery countrywide across Kenya." },
   { q: "What warranty do your tanks come with?", a: "All our tanks come with a manufacturer warranty of up to 10 years, covering defects in material and workmanship." },
   { q: "How do I choose the right tank size?", a: "As a general guide, a family of 4 needs about 1,000-2,000L. For farms and commercial use, 5,000-10,000L is recommended. Our team can help you decide." },
   { q: "Can I order in bulk for a project?", a: "Absolutely! We offer special bulk pricing for construction companies, NGOs, and institutional buyers. Contact us for a custom quote." },
